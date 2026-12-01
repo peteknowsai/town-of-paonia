@@ -37,7 +37,6 @@ export interface RawMeeting {
 const ev = (id: number) => `https://paoniaco.portal.civicclerk.com/event/${id}/files`;
 
 export const RAW_MEETINGS: RawMeeting[] = [
-  { eventId: 1635, start: "2026-09-30T18:30:00-06:00", title: "9/30/2026 Special Town Board Meeting", kind: "special", body: "Board of Trustees", bodyKey: "board", eventUrl: ev(1635) },
   { eventId: 530, start: "2026-10-05T18:00:00-06:00", title: "Planning Commission", kind: "other", body: "Planning Commission", bodyKey: "planning", eventUrl: ev(530) },
   { eventId: 588, start: "2026-10-06T17:00:00-06:00", title: "Ad Hoc Short-Term Rental Committee", kind: "other", body: "Ad Hoc Committee", bodyKey: "adhoc", eventUrl: ev(588) },
   { eventId: 1637, start: "2026-10-06T18:30:00-06:00", title: "Special Board Meeting", kind: "special", body: "Board of Trustees", bodyKey: "board", eventUrl: ev(1637) },
@@ -70,19 +69,6 @@ export const RAW_MEETINGS: RawMeeting[] = [
   { eventId: 1646, start: "2026-12-08T17:30:00-07:00", title: "Regular Town Board Meeting", kind: "regular", body: "Board of Trustees", bodyKey: "board", eventUrl: ev(1646) },
   { eventId: 1694, start: "2026-12-15T17:00:00-07:00", title: " 12/15/2026 Ad Hoc Short-Term Rental Committee", kind: "other", body: "Ad Hoc Committee", bodyKey: "adhoc", eventUrl: ev(1694) },
   { eventId: 1693, start: "2026-12-15T18:30:00-07:00", title: "12/15/2026 Standing Work Session", kind: "work-session", body: "Board of Trustees", bodyKey: "board", eventUrl: ev(1693) },
-  { eventId: 1672, start: "2026-12-31T18:00:00-07:00", title: "One Time Event", kind: "other", body: "Board of Trustees", bodyKey: "board", eventUrl: ev(1672) },
-  { eventId: 1681, start: "2027-01-04T18:00:00-07:00", title: "12/07/2026 Planning Commissions Meeting", kind: "other", body: "Planning Commission", bodyKey: "planning", eventUrl: ev(1681) },
-  { eventId: 1660, start: "2027-01-26T17:30:00-07:00", title: "Regular Town Board Meeting", kind: "regular", body: "Board of Trustees", bodyKey: "board", eventUrl: ev(1660) },
-  { eventId: 1682, start: "2027-02-01T18:00:00-07:00", title: "12/07/2026 Planning Commissions Meeting", kind: "other", body: "Planning Commission", bodyKey: "planning", eventUrl: ev(1682) },
-  { eventId: 1648, start: "2027-02-09T17:30:00-07:00", title: "12/08/2026 Regular Town Board Meeting", kind: "regular", body: "Board of Trustees", bodyKey: "board", eventUrl: ev(1648) },
-  { eventId: 1661, start: "2027-02-23T17:30:00-07:00", title: "Regular Town Board Meeting", kind: "regular", body: "Board of Trustees", bodyKey: "board", eventUrl: ev(1661) },
-  { eventId: 1683, start: "2027-03-01T18:00:00-07:00", title: "12/07/2026 Planning Commissions Meeting", kind: "other", body: "Planning Commission", bodyKey: "planning", eventUrl: ev(1683) },
-  { eventId: 1649, start: "2027-03-09T17:30:00-07:00", title: "12/08/2026 Regular Town Board Meeting", kind: "regular", body: "Board of Trustees", bodyKey: "board", eventUrl: ev(1649) },
-  { eventId: 1662, start: "2027-03-23T17:30:00-06:00", title: "Regular Town Board Meeting", kind: "regular", body: "Board of Trustees", bodyKey: "board", eventUrl: ev(1662) },
-  { eventId: 1684, start: "2027-04-05T18:00:00-06:00", title: "12/07/2026 Planning Commissions Meeting", kind: "other", body: "Planning Commission", bodyKey: "planning", eventUrl: ev(1684) },
-  { eventId: 1650, start: "2027-04-13T17:30:00-06:00", title: "12/08/2026 Regular Town Board Meeting", kind: "regular", body: "Board of Trustees", bodyKey: "board", eventUrl: ev(1650) },
-  { eventId: 1663, start: "2027-04-27T17:30:00-06:00", title: "Regular Town Board Meeting", kind: "regular", body: "Board of Trustees", bodyKey: "board", eventUrl: ev(1663) },
-  { eventId: 1685, start: "2027-05-03T18:00:00-06:00", title: "12/07/2026 Planning Commissions Meeting", kind: "other", body: "Planning Commission", bodyKey: "planning", eventUrl: ev(1685) },
-  { eventId: 1651, start: "2027-05-11T17:30:00-06:00", title: "12/08/2026 Regular Town Board Meeting", kind: "regular", body: "Board of Trustees", bodyKey: "board", eventUrl: ev(1651) },
-  { eventId: 1664, start: "2027-05-25T17:30:00-06:00", title: "Regular Town Board Meeting", kind: "regular", body: "Board of Trustees", bodyKey: "board", eventUrl: ev(1664) },
+  { eventId: 1696, start: "2027-01-11T17:30:00-07:00", title: "01/11/2027 Work Session Sustainable Futures", kind: "work-session", body: "Board of Trustees", bodyKey: "board", eventUrl: ev(1696) },
+  { eventId: 1699, start: "2027-01-25T17:30:00-07:00", title: "01/25/2027 Work Session Sustainable Futures", kind: "work-session", body: "Board of Trustees", bodyKey: "board", eventUrl: ev(1699) },
 ];
