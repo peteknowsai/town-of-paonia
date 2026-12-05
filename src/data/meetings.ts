@@ -37,7 +37,6 @@ export interface RawMeeting {
 const ev = (id: number) => `https://paoniaco.portal.civicclerk.com/event/${id}/files`;
 
 export const RAW_MEETINGS: RawMeeting[] = [
-  { eventId: 530, start: "2026-10-05T18:00:00-06:00", title: "Planning Commission", kind: "other", body: "Planning Commission", bodyKey: "planning", eventUrl: ev(530) },
   { eventId: 588, start: "2026-10-06T17:00:00-06:00", title: "Ad Hoc Short-Term Rental Committee", kind: "other", body: "Ad Hoc Committee", bodyKey: "adhoc", eventUrl: ev(588) },
   { eventId: 1637, start: "2026-10-06T18:30:00-06:00", title: "Special Board Meeting", kind: "special", body: "Board of Trustees", bodyKey: "board", eventUrl: ev(1637) },
   { eventId: 1607, start: "2026-10-06T18:45:00-06:00", title: "Standing Board Work Session", kind: "work-session", body: "Board of Trustees", bodyKey: "board", eventUrl: ev(1607) },
@@ -68,6 +67,7 @@ export const RAW_MEETINGS: RawMeeting[] = [
   { eventId: 1680, start: "2026-12-07T18:00:00-07:00", title: "12/07/2026 Planning Commissions Meeting", kind: "other", body: "Planning Commission", bodyKey: "planning", eventUrl: ev(1680) },
   { eventId: 1646, start: "2026-12-08T17:30:00-07:00", title: "Regular Town Board Meeting", kind: "regular", body: "Board of Trustees", bodyKey: "board", eventUrl: ev(1646) },
   { eventId: 1693, start: "2026-12-15T17:30:00-07:00", title: "12/15/2026 Standing Work Session", kind: "work-session", body: "Board of Trustees", bodyKey: "board", eventUrl: ev(1693) },
+  { eventId: 1700, start: "2026-12-28T17:30:00-07:00", title: "12/28/2026 Special Meeting", kind: "special", body: "Public Meeting", bodyKey: "other", eventUrl: ev(1700) },
   { eventId: 1696, start: "2027-01-11T17:30:00-07:00", title: "01/11/2027 Work Session Sustainable Futures", kind: "work-session", body: "Board of Trustees", bodyKey: "board", eventUrl: ev(1696) },
   { eventId: 1699, start: "2027-01-25T17:30:00-07:00", title: "01/25/2027 Work Session Sustainable Futures", kind: "work-session", body: "Board of Trustees", bodyKey: "board", eventUrl: ev(1699) },
 ];
