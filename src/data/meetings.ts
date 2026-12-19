@@ -71,4 +71,7 @@ export const RAW_MEETINGS: RawMeeting[] = [
   { eventId: 1704, start: "2027-01-12T17:30:00-07:00", title: "01/12/2027 Regular Town Board Meeting", kind: "regular", body: "Board of Trustees", bodyKey: "board", eventUrl: ev(1704) },
   { eventId: 1699, start: "2027-01-25T17:30:00-07:00", title: "01/25/2027 Work Session Sustainable Futures", kind: "work-session", body: "Board of Trustees", bodyKey: "board", eventUrl: ev(1699) },
   { eventId: 1705, start: "2027-01-26T17:30:00-07:00", title: "01/26/2027 Regular Town Board Meeting", kind: "regular", body: "Board of Trustees", bodyKey: "board", eventUrl: ev(1705) },
+  { eventId: 1706, start: "2027-02-01T18:00:00-07:00", title: "02/01/2027 Planning Commission Meeting", kind: "regular", body: "Board of Trustees", bodyKey: "board", eventUrl: ev(1706) },
+  { eventId: 1707, start: "2027-02-09T17:30:00-07:00", title: "02/09/2027 Regular Town Meeting", kind: "regular", body: "Board of Trustees", bodyKey: "board", eventUrl: ev(1707) },
+  { eventId: 1708, start: "2027-02-23T17:30:00-07:00", title: "02/23/2027 Regular Town Board Meeting", kind: "regular", body: "Board of Trustees", bodyKey: "board", eventUrl: ev(1708) },
 ];
