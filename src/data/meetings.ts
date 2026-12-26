@@ -37,8 +37,6 @@ export interface RawMeeting {
 const ev = (id: number) => `https://paoniaco.portal.civicclerk.com/event/${id}/files`;
 
 export const RAW_MEETINGS: RawMeeting[] = [
-  { eventId: 1671, start: "2026-10-26T17:30:00-06:00", title: "10/26/2026 Board Special Meeting", kind: "special", body: "Public Meeting", bodyKey: "other", eventUrl: ev(1671) },
-  { eventId: 1638, start: "2026-10-26T18:00:00-06:00", title: "Board Work Session with Sustainable Futures LLC", kind: "work-session", body: "Board of Trustees", bodyKey: "board", eventUrl: ev(1638) },
   { eventId: 517, start: "2026-10-27T18:30:00-06:00", title: "Regular Town Board Meeting", kind: "regular", body: "Board of Trustees", bodyKey: "board", eventUrl: ev(517) },
   { eventId: 1640, start: "2026-10-28T17:30:00-06:00", title: "Town Board Budget Work Session", kind: "work-session", body: "Board of Trustees", bodyKey: "board", eventUrl: ev(1640) },
   { eventId: 531, start: "2026-11-02T18:00:00-07:00", title: "Planning Commission", kind: "other", body: "Planning Commission", bodyKey: "planning", eventUrl: ev(531) },
